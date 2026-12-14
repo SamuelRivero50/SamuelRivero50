@@ -1,39 +1,127 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Bebas+Neue&color=da412c&size=50&center=true&vCenter=true&width=1000&lines=Welcome+to+my+GitHub+profile!;My+name+is+Samuel+Rivero;I'm+a+Freelancer+Full+Stack+Developer)](https://git.io/typing-svg)
+<div align="center">
+  <a href="https://samuel-rivero-portfolio.netlify.app"><img src="assets/banner.svg" width="100%" alt="Samuel Rivero - Full Stack Developer | DevOps | QA" /></a>
+</div>
 
-Based in Colombia, I'm passionate about building Full-Stack web apps that solve real-world problems through clean, functional design.
+<br>
 
-Currently working on multiple projects while growing my skills in modern web technologies. Always curious, always building.
+<div align="center">
+  <nobr>
+    <a href="https://samuel-rivero-portfolio.netlify.app"><img src="assets/contacts/portfolio.svg" title="Portfolio" width="17.73%" /></a><!--
+--><img src="assets/sp.svg" width="2.84%" /><!--
+--><a href="https://www.linkedin.com/in/rivero-dev/"><img src="assets/contacts/linkedin.svg" title="LinkedIn" width="17.73%" /></a><!--
+--><img src="assets/sp.svg" width="2.84%" /><!--
+--><a href="mailto:samuelenriquerivero@gmail.com"><img src="assets/contacts/email.svg" title="Email" width="17.73%" /></a><!--
+--><img src="assets/sp.svg" width="2.84%" /><!--
+--><a href="https://www.upwork.com/freelancers/~01983e6f2a74e59ac4?mp_source=share"><img src="assets/contacts/upwork.svg" title="Upwork" width="17.73%" /></a><!--
+--><img src="assets/sp.svg" width="2.84%" /><!--
+--><a href="https://x.com/RiveroDeveloper"><img src="assets/contacts/x.svg" title="X" width="17.73%" /></a>
+  </nobr>
+</div>
 
-My personal portfolio: **[View Portfolio](https://samuel-rivero-portfolio.netlify.app)** <!-- Replace with your actual Netlify URL -->
+<br>
 
----
+<div align="center">
+  <img src="assets/cards/about.svg" width="100%" alt="About me" />
+</div>
 
-### About Me
+<br>
 
-- Systems Engineering student with real-world academic and independent project experience  
-- Self-motivated and eager to keep learning  
-- Focused on both frontend & backend development  
+<div align="center">
+  <img src="assets/headers/experience.svg" width="100%" alt="Experience" />
+</div>
 
----
+<div align="center">
+  <nobr>
+    <a href="https://www.linkedin.com/in/rivero-dev/"><img src="assets/cards/exp1.svg" width="32.386%" /></a><!--
+--><img src="assets/sp.svg" width="1.421%" /><!--
+--><a href="https://www.linkedin.com/in/rivero-dev/"><img src="assets/cards/exp2.svg" width="32.386%" /></a><!--
+--><img src="assets/sp.svg" width="1.421%" /><!--
+--><a href="https://www.linkedin.com/in/rivero-dev/"><img src="assets/cards/exp3.svg" width="32.386%" /></a>
+  </nobr>
+</div>
 
-### I'm looking to collaborate on:
-- Small freelance projects
-- Open source beginner-friendly repositories
-- Real-world problem-solving apps
+<br>
 
-### I'm currently learning:
-- TypeScript
-- FastAPI
-- Deployment & DevOps basics (Docker, Vercel, etc.)
+<div align="center">
+  <img src="assets/headers/stack.svg" width="100%" alt="Tech stack" />
+</div>
 
-### Ask me about:
-- Learning full stack as a student
+<div align="center">
+  <nobr>
+    <img src="assets/stack/languages.svg" title="Languages" width="49.29%" /><!--
+--><img src="assets/sp.svg" width="1.42%" /><!--
+--><img src="assets/stack/devops.svg" title="DevOps & Cloud" width="49.29%" />
+  </nobr>
+</div>
 
----
+<div align="center">
+  <nobr>
+    <img src="assets/stack/frontend.svg" title="Frontend" width="49.29%" /><!--
+--><img src="assets/sp.svg" width="1.42%" /><!--
+--><img src="assets/stack/backend.svg" title="Backend" width="49.29%" />
+  </nobr>
+</div>
 
-## Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rivero-dev/) [![Up Work](https://img.shields.io/badge/Upwork-494949?style=flat&logo=upwork)](https://www.upwork.com/freelancers/~01983e6f2a74e59ac4?mp_source=share) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/RiveroDeveloper) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:samuelenriquerivero@gmail.com)
+<div align="center">
+  <nobr>
+    <img src="assets/stack/databases.svg" title="Databases" width="49.29%" /><!--
+--><img src="assets/sp.svg" width="1.42%" /><!--
+--><img src="assets/stack/tools.svg" title="Testing & Tools" width="49.29%" />
+  </nobr>
+</div>
 
-# Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)  ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)  ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
+<br>
 
+<div align="center">
+  <img src="assets/headers/projects.svg" width="100%" alt="Featured projects" />
+</div>
+
+<div align="center">
+  <nobr>
+    <a href="https://github.com/RiveroDeveloper/cocoapp"><img src="assets/projects/project1.svg" width="32.386%" /></a><!--
+--><img src="assets/sp.svg" width="1.421%" /><!--
+--><a href="https://github.com/RiveroDeveloper/audio-based-cv-generator"><img src="assets/projects/project2.svg" width="32.386%" /></a><!--
+--><img src="assets/sp.svg" width="1.421%" /><!--
+--><a href="https://github.com/RiveroDeveloper/boat-ui-interface"><img src="assets/projects/project3.svg" width="32.386%" /></a>
+  </nobr>
+</div>
+
+<div align="center">
+  <nobr>
+    <a href="https://github.com/RiveroDeveloper/net-drive"><img src="assets/projects/project4.svg" width="32.386%" /></a><!--
+--><img src="assets/sp.svg" width="1.421%" /><!--
+--><a href="https://github.com/RiveroDeveloper/auto-match"><img src="assets/projects/project5.svg" width="32.386%" /></a><!--
+--><img src="assets/sp.svg" width="1.421%" /><!--
+--><a href="https://github.com/RiveroDeveloper/package-monitor"><img src="assets/projects/project6.svg" width="32.386%" /></a>
+  </nobr>
+</div>
+
+<div align="center">
+  <nobr>
+    <a href="https://github.com/RiveroDeveloper/prospect-audio-filler"><img src="assets/projects/project7.svg" width="32.386%" /></a><!--
+--><img src="assets/sp.svg" width="1.421%" /><!--
+--><a href="https://github.com/SamuelRivero50?tab=repositories"><img src="assets/projects/project8.svg" width="32.386%" /></a><!--
+--><img src="assets/sp.svg" width="1.421%" /><!--
+--><a href="https://samuel-rivero-portfolio.netlify.app"><img src="assets/projects/project9.svg" width="32.386%" /></a>
+  </nobr>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="assets/headers/activity.svg" width="100%" alt="GitHub activity" />
+</div>
+
+<div align="center">
+  <nobr>
+    <a href="https://github.com/SamuelRivero50"><img src="assets/cards/stats.svg" title="GitHub stats" width="49.29%" /></a><!--
+--><img src="assets/sp.svg" width="1.42%" /><!--
+--><img src="assets/cards/currently.svg" title="Currently" width="49.29%" />
+  </nobr>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="assets/footer.svg" width="100%" />
+</div>
